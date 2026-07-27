@@ -6,7 +6,7 @@
 **What it is:** Local, read-only, project-first dashboard — "what am I working on, where did it stop, what's next, which PRs belong to which project." Python ≥3.10, src-layout, zero runtime deps. Public OSS.
 **Updated:** 2026-07-15
 **Branch:** main
-**HEAD:** (main) — v0.3.0 released
+**HEAD:** 71bc78c — docs: install — brew + git-pinned pip (package not on PyPI yet)
 **Tree:** clean
 
 **Commands:** `PYTHONPATH=src python3 -m pytest tests/ -q` (34 tests) · `PYTHONPATH=src python3 -m coding_control_tower scan` (rebuild snapshot) · `… serve` (dashboard on :7777) · `… doctor` (adapter check).

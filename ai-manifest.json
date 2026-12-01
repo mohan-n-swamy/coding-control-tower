@@ -5,7 +5,7 @@
   "name": "coding-control-tower",
   "headline": "Coding Control Tower \u2014 Local Multi-Repo AI Work Ledger",
   "description": "Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions.",
-  "abstract": "A local, privacy-first CLI and visual mission grid tracking active git branches, open PRs, stalled projects, session handoffs, and single next physical actions across every repository on your machine.",
+  "abstract": "Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions.",
   "problemSolved": "Running 5-15 parallel AI coding sessions leaves half-finished branches and forgotten PRs scattered across `~/work`. `coding-control-tower` scans local git state and session breadcrumbs into one deterministic work ledger.",
   "license": "https://opensource.org/licenses/MIT",
   "codeRepository": "https://github.com/mohan-n-swamy/coding-control-tower",
@@ -44,8 +44,7 @@
   "configurableInputs": [
     {
       "name": "LOG_LEVEL",
-      "default": "info",
-      "description": "Optional diagnostic verbosity control"
+      "default": "info"
     }
   ],
   "quickstart": [

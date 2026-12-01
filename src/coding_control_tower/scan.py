@@ -20,7 +20,7 @@ ACTIVE_HOURS = 6
 HISTORY_DAYS = 30
 PR_CACHE_SECONDS = 900
 SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "dist", "build", "__pycache__", "Library"}
-ACRONYMS = {"ai": "AI", "api": "API", "cli": "CLI", "cpo": "CPO", "mcp": "MCP", "oh": "OH", "ui": "UI", "voc": "VOC"}
+ACRONYMS = {"ai": "AI", "api": "API", "cli": "CLI", "cpo": "CPO", "mcp": "MCP", "oh": "ORG", "ui": "UI", "voc": "VOC"}
 SECRET_PATTERNS = [
     re.compile(r"sk-[A-Za-z0-9_-]{16,}"),
     re.compile(r"gh[pousr]_[A-Za-z0-9]{20,}"),

@@ -2,7 +2,7 @@
 
 > Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions.
 
-A local, privacy-first CLI and visual mission grid tracking active git branches, open PRs, stalled projects, session handoffs, and single next physical actions across every repository on your machine.
+Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions.
 
 - Live AI Web Index: https://mohan-n-swamy.github.io/repos/coding-control-tower/
 - Single-File Full Context (`llms-full.txt`): https://mohan-n-swamy.github.io/repos/coding-control-tower/llms-full.txt

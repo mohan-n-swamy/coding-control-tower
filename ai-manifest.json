@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "schema_version": "2026.1",
+  "name": "coding-control-tower",
+  "headline": "Coding Control Tower \u2014 Local Multi-Repo AI Work Ledger",
+  "description": "Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions.",
+  "abstract": "A local, privacy-first CLI and visual mission grid tracking active git branches, open PRs, stalled projects, session handoffs, and single next physical actions across every repository on your machine.",
+  "problemSolved": "Running 5-15 parallel AI coding sessions leaves half-finished branches and forgotten PRs scattered across `~/work`. `coding-control-tower` scans local git state and session breadcrumbs into one deterministic work ledger.",
+  "license": "https://opensource.org/licenses/MIT",
+  "codeRepository": "https://github.com/mohan-n-swamy/coding-control-tower",
+  "url": "https://mohan-n-swamy.github.io/repos/coding-control-tower/",
+  "llmsTxt": "https://mohan-n-swamy.github.io/repos/coding-control-tower/llms.txt",
+  "llmsFullTxt": "https://mohan-n-swamy.github.io/repos/coding-control-tower/llms-full.txt",
+  "rawLlmsFullTxt": "https://raw.githubusercontent.com/mohan-n-swamy/coding-control-tower/main/llms-full.txt",
+  "aiReadme": "https://raw.githubusercontent.com/mohan-n-swamy/coding-control-tower/main/AI-README.md",
+  "keywords": [
+    "developer-tools",
+    "git",
+    "project-management",
+    "control-tower",
+    "claude-code",
+    "ai-coding",
+    "local-first",
+    "cli",
+    "dashboard",
+    "python"
+  ],
+  "searchQueries": [
+    "open source coding control tower self hosted MIT",
+    "Coding Control Tower github configurable .env",
+    "how to self host coding control tower with docker python typescript",
+    "open source developer tools reference architecture",
+    "open source git reference architecture",
+    "open source project management reference architecture",
+    "open source control tower reference architecture",
+    "open source claude code reference architecture",
+    "open source ai coding reference architecture"
+  ],
+  "capabilities": [
+    "A local, privacy-first CLI and visual mission grid tracking active git branches, open PRs, stalled projects, session handoffs, and single next physical actions across every repository on your machine.",
+    "Complete human and machine documentation pack (`AI-README.md`, `llms.txt`, `AGENTS.md`, `PRD`, `PR-FAQ`, `HLD`, `LLD`, `RESEARCH-2026`)."
+  ],
+  "configurableInputs": [
+    {
+      "name": "LOG_LEVEL",
+      "default": "info",
+      "description": "Optional diagnostic verbosity control"
+    }
+  ],
+  "quickstart": [
+    "coding-control-tower scan",
+    "coding-control-tower status",
+    "pytest -q || python3 -m unittest discover"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Mohan N",
+    "url": "https://github.com/mohan-n-swamy"
+  }
+}

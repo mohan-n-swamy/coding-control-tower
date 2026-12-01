@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "name": "coding-control-tower",
+  "title": "Coding Control Tower \u2014 Local Multi-Repo AI Work Ledger",
+  "description": "Local, privacy-first multi-repository AI coding work ledger tracking active branches, open PRs, stalled projects, and next actions.",
+  "license": "MIT",
+  "url": "https://mohan-n-swamy.github.io/repos/coding-control-tower/",
+  "repository": "https://github.com/mohan-n-swamy/coding-control-tower",
+  "documentationUrl": "https://mohan-n-swamy.github.io/repos/coding-control-tower/llms-full.txt",
+  "llmsTxtUrl": "https://mohan-n-swamy.github.io/repos/coding-control-tower/llms.txt",
+  "aiManifestUrl": "https://mohan-n-swamy.github.io/repos/coding-control-tower/ai-manifest.json",
+  "capabilities": [
+    "A local, privacy-first CLI and visual mission grid tracking active git branches, open PRs, stalled projects, session handoffs, and single next physical actions across every repository on your machine.",
+    "Complete human and machine documentation pack (`AI-README.md`, `llms.txt`, `AGENTS.md`, `PRD`, `PR-FAQ`, `HLD`, `LLD`, `RESEARCH-2026`)."
+  ],
+  "keywords": [
+    "developer-tools",
+    "git",
+    "project-management",
+    "control-tower",
+    "claude-code",
+    "ai-coding",
+    "local-first",
+    "cli",
+    "dashboard",
+    "python"
+  ]
+}

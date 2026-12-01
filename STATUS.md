@@ -2,7 +2,7 @@
 
 > **Resume prompt** — paste this whole file into Claude Code or Codex to pick up where I stopped. It is self-contained: repo path, state, commands, and the next action are all below.
 
-**Repo:** `~/code workshop/claude projects/Orange Health/coding-control-tower` (`cd` here first)
+**Repo:** `~/code workshop/claude projects/NorthstarOps/coding-control-tower` (`cd` here first)
 **What it is:** Local, read-only, project-first dashboard — "what am I working on, where did it stop, what's next, which PRs belong to which project." Python ≥3.10, src-layout, zero runtime deps. Public OSS.
 **Updated:** 2026-07-15
 **Branch:** main

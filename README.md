@@ -1,5 +1,7 @@
 # Coding Control Tower
 
+[![Start](https://github.com/mohan-n-swamy/coding-control-tower/actions/workflows/start.yml/badge.svg)](https://github.com/mohan-n-swamy/coding-control-tower/actions/workflows/start.yml)
+
 **Mission control for developers who run many AI coding agents in parallel.** One
 local page that answers the only four questions that matter when you come back to
 your desk:
@@ -48,6 +50,20 @@ inventing one — that honesty rule shapes every panel.
 - **PR contract cards** — each PR shows its body's checklist as a task meter,
   its own claimed progress, and evidence badges. Merge status alone never counts
   as "delivered" — that requires an explicit Outcome section in the PR body.
+
+## Quickstart
+
+```bash
+git clone https://github.com/mohan-n-swamy/coding-control-tower.git && cd coding-control-tower && make start
+```
+
+When it works, you see all unit tests pass (`OK`) followed by `init` and `scan` writing config and snapshot state inside `.local-run/` without touching your home directory.
+
+Prerequisites: Python 3.10+ (with `venv` and `pip`), `make`.
+
+Next:
+- Serve the local dashboard against the in-repo state: `XDG_CONFIG_HOME="$PWD/.local-run/config" XDG_STATE_HOME="$PWD/.local-run/state" .venv/bin/coding-control-tower serve --no-open`
+- Install system-wide with Homebrew or `pipx` below, then run `coding-control-tower init` and `coding-control-tower`.
 
 ## Install
 
@@ -164,10 +180,11 @@ See [SECURITY.md](SECURITY.md) for reporting vulnerabilities.
 ## Development
 
 ```bash
-python -m unittest discover -s tests -v
-python -m pip install --no-deps .
-coding-control-tower init --non-interactive --name Test --project-root "$PWD" --no-github
-coding-control-tower scan
+python3 -m venv .venv
+.venv/bin/python -m pip install --no-deps .
+.venv/bin/python -m unittest discover -s tests -v
+XDG_CONFIG_HOME="$PWD/.local-run/config" XDG_STATE_HOME="$PWD/.local-run/state" .venv/bin/coding-control-tower init --non-interactive --name Test --project-root "$PWD" --no-github
+XDG_CONFIG_HOME="$PWD/.local-run/config" XDG_STATE_HOME="$PWD/.local-run/state" .venv/bin/coding-control-tower scan
 ```
 
 MIT licensed.

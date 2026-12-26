@@ -3,6 +3,8 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 .venv/
+.env
+.local-run/
 build/
 dist/
 .DS_Store

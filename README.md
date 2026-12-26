@@ -1,5 +1,7 @@
 # Coding Control Tower
 
+[![Start](https://github.com/mohan-n-swamy/coding-control-tower/actions/workflows/start.yml/badge.svg)](https://github.com/mohan-n-swamy/coding-control-tower/actions/workflows/start.yml)
+
 **Mission control for developers who run many AI coding agents in parallel.** One
 local page that answers the only four questions that matter when you come back to
 your desk:
